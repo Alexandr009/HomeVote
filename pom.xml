@@ -69,10 +69,12 @@
                      </dependency>
 
                      <!-- Добавить для безопасности -->
+        <!--
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-security</artifactId>
         </dependency>
+        -->
 <!--
          JWT токены
         <dependency>

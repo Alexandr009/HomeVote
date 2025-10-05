@@ -6,6 +6,8 @@ import ru.practicum.owner.model.Owner;
 import ru.practicum.owner.model.OwnerRequestDto;
 import ru.practicum.owner.repository.OwnerRepository;
 
+import java.util.List;
+
 @Service
 public class OwnerServiceImp implements OwnerService {
 
@@ -23,5 +25,11 @@ public class OwnerServiceImp implements OwnerService {
         newOwner.setPremisesNumber(owner.getPremisesNumber());
         ownerRepository.save(newOwner);
         return newOwner;
+    }
+
+    @Override
+    public List<Owner>  getAllOwner() {
+        List<Owner> owners = ownerRepository.findAll();
+        return owners;
     }
 }

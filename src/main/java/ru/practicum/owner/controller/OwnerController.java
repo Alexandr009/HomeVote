@@ -21,11 +21,11 @@ public class OwnerController {
         this.ownerService = ownerService;
     }
 
-//    @GetMapping
-//    public List<Owner> getOwners() {
-//        //
-//        return null;
-//    }
+    @GetMapping
+    public List<Owner> getOwners() {
+        List<Owner> listOwner = ownerService.getAllOwner();
+        return listOwner;
+    }
 
 //    @GetMapping
 //    public Owner getOwnerById(int id) {
